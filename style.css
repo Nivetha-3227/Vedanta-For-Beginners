@@ -149,3 +149,17 @@ h1 {
   font-size: 0.85rem;
   color: #5C3D2E;
 }
+.back-btn {
+    display: inline-block;
+    background-color: #5C3D2E;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 1rem;
+    transition: background 0.2s;
+}
+
+.back-btn:hover {
+    background-color: #D4A853;
+}
