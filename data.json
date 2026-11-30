@@ -458,7 +458,22 @@
         { "label": "2,3", "english": "Narayaneeyam d1 sloka 2,3.m4a" },
         { "label": "4", "english": "Narayaneeyam d1 sloka 4.m4a" },
         { "label": "5", "english": "Narayaneeyam d1 sloka 5.m4a" },
-        { "label": "6", "english": "Narayaneeyam d1 sloka 6.m4a" }
+        { "label": "6", "english": "Narayaneeyam d1 sloka 6.m4a" },
+        { "label": "7", "english": "Narayaneeyam d1 sloka 7.m4a" },
+        { "label": "8", "english": "Narayaneeyam d1 sloka 8.m4a" },
+        { "label": "9", "english": "Narayaneeyam d1 sloka 9.m4a" },
+        { "label": "10", "english": "Narayaneeyam d1 sloka 10.m4a" }
+      ]
+    },
+        {
+      "number": 2,
+      "slokas": [
+        { "label": "1", "english": "Narayaneeyam d2 sloka 1.m4a" },
+        { "label": "2", "english": "Narayaneeyam d2 sloka 2.m4a" },
+        { "label": "3", "english": "Narayaneeyam d2 sloka 3.m4a" },
+        { "label": "4", "english": "Narayaneeyam d2 sloka 4.m4a" },
+        { "label": "5", "english": "Narayaneeyam d2 sloka 5.m4a" },
+        { "label": "6", "english": "Narayaneeyam d2 sloka 6.m4a" }
       ]
     }
   ]
