@@ -17,7 +17,7 @@
   </nav>
 
   <div class="section">
-    <h2>Narayaneeyam</h2>
+    <h2 id="page-title">Narayaneeyam</h2>
     <div id="container"></div>
   </div>
 
@@ -48,11 +48,18 @@
       .then(res => res.json())
       .then(data => {
         const container = document.getElementById('container');
+        const params = new URLSearchParams(window.location.search);
+        const dNum = parseInt(params.get('dasakam'));
+        const dasakams = data.narayaneeyam.dasakams;
 
-        data.narayaneeyam.dasakams.forEach(dasakam => {
-          const heading = document.createElement('h3');
-          heading.innerText = 'Dasakam ' + dasakam.number;
-          container.appendChild(heading);
+        if (dNum) {
+          // View 2: slokas of one dasakam
+          const dasakam = dasakams.find(d => d.number === dNum);
+          document.getElementById('page-title').innerText = 'Narayaneeyam - Dasakam ' + dNum;
+
+          const back = document.createElement('p');
+          back.innerHTML = '<a href="narayaneeyam.html">← All Dasakams</a>';
+          container.appendChild(back);
 
           dasakam.slokas.forEach(sloka => {
             const div = document.createElement('div');
@@ -63,7 +70,24 @@
             `;
             container.appendChild(div);
           });
-        });
+        } else {
+          // View 1: grid of dasakam cards
+          const grid = document.createElement('div');
+          grid.className = 'chapter-grid';
+
+          dasakams.forEach(d => {
+            const card = document.createElement('a');
+            card.className = 'chapter-card';
+            card.href = 'narayaneeyam.html?dasakam=' + d.number;
+            card.innerHTML = `
+              <span class="chapter-num">${String(d.number).padStart(2, '0')}</span>
+              <span class="chapter-name">Dasakam ${d.number}</span>
+            `;
+            grid.appendChild(card);
+          });
+
+          container.appendChild(grid);
+        }
       })
       .catch(error => {
         console.error('Error loading data:', error);
