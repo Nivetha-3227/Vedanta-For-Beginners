@@ -492,5 +492,10 @@
     { "label": "9,10", "file": "Hastamalakeeyam 9,10.m4a" },
     { "label": "11,12", "file": "Hastamalakeeyam 11,12.m4a" }
   ]
+},
+  "kathaupanishad": {
+  "lectures": [
+    { "label": "Introduction", "file": "Kato upanishad introduction.m4a" }
+  ]
 }
 }
